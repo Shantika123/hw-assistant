@@ -1,0 +1,16 @@
+{
+   "blockdevices": [
+      {"name":"loop0", "size":4096, "type":"loop", "model":null, "rota":false, "tran":null, "mountpoint":"/snap/bare/5", "fstype":"squashfs"},
+      {"name":"sda", "size":"1000204886016", "type":"disk", "model":"ST1000LM035-1RK172", "rota":"1", "tran":"sata", "mountpoint":null, "fstype":null,
+         "children": [
+            {"name":"sda1", "size":"1000203837440", "type":"part", "model":null, "rota":"1", "tran":null, "mountpoint":"/data", "fstype":"ext4"}
+         ]
+      },
+      {"name":"nvme0n1", "size":512110190592, "type":"disk", "model":"SAMSUNG MZVLQ512HBLU-00B00", "rota":false, "tran":"nvme", "mountpoint":null, "fstype":null,
+         "children": [
+            {"name":"nvme0n1p1", "size":536870912, "type":"part", "model":null, "rota":false, "tran":"nvme", "mountpoint":"/boot/efi", "fstype":"vfat"},
+            {"name":"nvme0n1p2", "size":511571165184, "type":"part", "model":null, "rota":false, "tran":"nvme", "mountpoint":"/", "fstype":"ext4"}
+         ]
+      }
+   ]
+}

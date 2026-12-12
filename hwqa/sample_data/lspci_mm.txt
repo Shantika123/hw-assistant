@@ -1,0 +1,7 @@
+00:00.0 "Host bridge" "Intel Corporation" "Alder Lake UP3 Host and DRAM Controller" -r04 "Lenovo" "Device 3803"
+00:02.0 "VGA compatible controller" "Intel Corporation" "Alder Lake-UP3 GT2 [Iris Xe Graphics]" -r0c "Lenovo" "Device 3803"
+00:14.0 "USB controller" "Intel Corporation" "Alder Lake PCH USB 3.2 xHCI Host Controller" -r01 -p30 "Lenovo" "Device 3803"
+00:1f.3 "Multimedia audio controller" "Intel Corporation" "Alder Lake PCH-P High Definition Audio Controller" -r01 "Lenovo" "Device 3803"
+01:00.0 "3D controller" "NVIDIA Corporation" "GA107M [GeForce RTX 2050]" -ra1 "Lenovo" "Device 3803"
+02:00.0 "Network controller" "Intel Corporation" "Wi-Fi 6 AX201" -r20 "Intel Corporation" "Wi-Fi 6 AX201 160MHz"
+03:00.0 "Non-Volatile memory controller" "Samsung Electronics Co Ltd" "NVMe SSD Controller PM991/PM991a" "Samsung Electronics Co Ltd" "Device a801"
